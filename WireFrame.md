@@ -1,0 +1,6 @@
+![Home page logged out](https://user-images.githubusercontent.com/112693919/226763877-f36392ce-3274-466f-8e97-2f5249b8b77d.png)
+![Home page logged in](https://user-images.githubusercontent.com/112693919/226763881-0ddad0b0-06b2-470f-a8e5-18d9a9ca404a.png)
+![My page](https://user-images.githubusercontent.com/112693919/226763893-10973b06-f0a6-414c-8e64-63f9133b515c.png)
+![Other user page](https://user-images.githubusercontent.com/112693919/226763902-2c59c20d-faed-4084-8207-ceb824539d15.png)
+![Modals](https://user-images.githubusercontent.com/112693919/226763907-96f026ba-54d9-45fa-b59b-4362a74c60bc.png)
+![BlackList](https://user-images.githubusercontent.com/112693919/226763912-f29f566f-05b1-4ddf-b590-07337160f6fb.png)
