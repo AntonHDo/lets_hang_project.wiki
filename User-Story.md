@@ -56,7 +56,7 @@
 - As a logged out user, I want the site to pop up a sign in/ sign up modal.
 
   - When I'm on the `/location/:id` page:
-- As a logged in user, i want to be able to see all the other users profile pictures with their username, first/last name, age, level, and profile picture if available.
+- As a logged in user, i want to be able to see all users profile pictures with their first/last name, and bio if available.
     - I can click on their username/profile picture to lead to their main profile page.
 
 ### Schedule/create a meet up time
