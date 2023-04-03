@@ -59,39 +59,14 @@
 - As a logged in user, i want to be able to see all the other users profile pictures with their username, first/last name, age, level, and profile picture if available.
     - I can click on their username/profile picture to lead to their main profile page.
 
-
-### Other users profile page
-
-  - When I'm on the `/user/:id` page:
-- As a logged out user, clicking add to cart or cart nav button would redirect or show modal to sign in
-- As a logged in user, i want to be able to see all the descriptions of the user's about me, along with a add friend button.
-- As a logged in user, after clicking the add friend button, the other user will get a notification to accept, deny, or blacklist the request.
-- If approved by other user, the logged in user will see a "hang out" button on the other users profile page
-
-### Adding a friend
- - When I'm on the `/user/:id` page:
-  - When add friend button is pressed,  the other user will get a notification to accept, deny, or blacklist the request.
-  - The button will be changed from "add friend" to "pending". If pressed again, it will retract the notification to the other user.
-  - If accepted by other user, Button will be disabled, and be changed to "Friend!"
-
-### Deleting a friend
-
- - When I'm on the `/user/:id` page:
- - As a logged in user, on the other users page, i can choose to unfriend them/ blacklist them.
- -  When im on `/current` page:
- - There is also a unfriend button there as well.
-
-### Blacklist a user
-- If this is chosen, then it will add the blacklisted users name to another page with the end point `/current/blacklist`
-- The black listed user will not be able to add/contact the user who black listed them.
-
-
 ### Schedule/create a meet up time
 - When clicked, a modal will pop up a form which allows user to fill out time and date to meet up with the other user.
 - The other user will then get a notification to accept or deny the request.
-- Every pair of users can only have one scheduled meetup.
 - If user already has a scheduled meetup, "hang out" button will be disabled
     - I cannot choose a past date.
+    - I cannot choose a time past 11pm.
+    - I cannot choose a time before 6am.
+    - I cannot make a scheduling if it conflicts with another users scheduling.
 
 
 ### Manage profile page
@@ -111,3 +86,32 @@
 - When im on the `/current` page:
 - If button is clicked, a modal will pop up to confirm deletion a long with a textarea.
 - Either user can choose to delete the scheduled meet up and choose to leave a reason why.
+
+### Notifications
+- When a scheduling is made, I want to see a notification appear on the user who I made a scheduling with.
+- When they accept or decline the invite, the notification will be deleted.
+
+### Other users profile page (Not yet implemented)
+
+  - When I'm on the `/user/:id` page:
+- As a logged out user, clicking add to cart or cart nav button would redirect or show modal to sign in
+- As a logged in user, i want to be able to see all the descriptions of the user's about me, along with a add friend button.
+- As a logged in user, after clicking the add friend button, the other user will get a notification to accept, deny, or blacklist the request.
+- If approved by other user, the logged in user will see a "hang out" button on the other users profile page
+
+### Adding a friend (Not yet implemented)
+ - When I'm on the `/user/:id` page:
+  - When add friend button is pressed,  the other user will get a notification to accept, deny, or blacklist the request.
+  - The button will be changed from "add friend" to "pending". If pressed again, it will retract the notification to the other user.
+  - If accepted by other user, Button will be disabled, and be changed to "Friend!"
+
+### Deleting a friend (Not yet implemented)
+
+ - When I'm on the `/user/:id` page:
+ - As a logged in user, on the other users page, i can choose to unfriend them/ blacklist them.
+ -  When im on `/current` page:
+ - There is also a unfriend button there as well.
+
+### Blacklist a user (Not yet implemented)
+- If this is chosen, then it will add the blacklisted users name to another page with the end point `/current/blacklist`
+- The black listed user will not be able to add/contact the user who black listed them.
