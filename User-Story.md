@@ -43,21 +43,24 @@
 
 ## LetsHang!
 
-### Viewing Home
+### Splash Page
+- When I am logged out, I can only view `/` page, which is the location
+- I will be directed to sign in or sign up
+- If I scroll down, I will see the about me along with other information
 
-- As a logged in _or_ logged out user, I want to be able to view all the locations and all the users that are located in that location
+### Viewing Locations
 
-  - When I'm on the `/` page:
-    - I can view all locations and all the users that are located in that location
-    - as a logged out user, I want the first part of the body of the page to tell that i should sign in or sign up.
-    - If i am not logged in and i click on anything, I want the site to pop up a sign in/ sign up modal.
+- As a logged in user, I want to be able to view all the locations and all the users that are located in that location
 
-- As a logged in user, i want to be able to click on the locations cards/images to lead me to a page that shows all profiles of other users that go to that location.
-- As a logged out user, I want the site to pop up a sign in/ sign up modal.
+- When I'm on the `/home` page:
+    - I can view all locations and the user count that are located in that location
+   
+
+- As a logged in user, I want to be able to click on the locations cards/images to lead me to a page that shows all profiles of other users that go to that location.
 
   - When I'm on the `/location/:id` page:
-- As a logged in user, i want to be able to see all users profile pictures with their first/last name, and bio if available.
-    - I can click on their username/profile picture to lead to their main profile page.
+- As a logged in user, I want to be able to see all users profile pictures with their first/last name.
+    - I can click on their username/profile picture to open a modal, which allows me to schedule meetings and/or add them as a friend.
 
 ### Schedule/create a meet up time
 - When clicked, a modal will pop up a form which allows user to fill out time and date to meet up with the other user.
@@ -70,7 +73,7 @@
 
 
 ### Manage profile page
-- When im on the `/current` page:
+- When I'm on the `/current` page:
 - On the user's profile page, there will be an edit button which allows the user to edit the times of when to meet up
 - There will also be a delete button as well.
 
@@ -83,35 +86,22 @@
 
 
 ### Delete a meet up
-- When im on the `/current` page:
+- When I'm on the `/current` page:
 - If button is clicked, a modal will pop up to confirm deletion a long with a textarea.
 - Either user can choose to delete the scheduled meet up and choose to leave a reason why.
 
 ### Notifications
 - When a scheduling is made, I want to see a notification appear on the user who I made a scheduling with.
 - When they accept or decline the invite, the notification will be deleted.
+- Same functionality for friend request as well.
 
-### Other users profile page (Not yet implemented)
-
+### Adding a friend 
   - When I'm on the `/user/:id` page:
-- As a logged out user, clicking add to cart or cart nav button would redirect or show modal to sign in
-- As a logged in user, i want to be able to see all the descriptions of the user's about me, along with a add friend button.
-- As a logged in user, after clicking the add friend button, the other user will get a notification to accept, deny, or blacklist the request.
-- If approved by other user, the logged in user will see a "hang out" button on the other users profile page
-
-### Adding a friend (Not yet implemented)
- - When I'm on the `/user/:id` page:
   - When add friend button is pressed,  the other user will get a notification to accept, deny, or blacklist the request.
   - The button will be changed from "add friend" to "pending". If pressed again, it will retract the notification to the other user.
   - If accepted by other user, Button will be disabled, and be changed to "Friend!"
 
-### Deleting a friend (Not yet implemented)
+### Deleting a friend 
 
- - When I'm on the `/user/:id` page:
- - As a logged in user, on the other users page, i can choose to unfriend them/ blacklist them.
- -  When im on `/current` page:
- - There is also a unfriend button there as well.
+ - As a logged in user, I can choose to unfriend them/delete them on my profile page.
 
-### Blacklist a user (Not yet implemented)
-- If this is chosen, then it will add the blacklisted users name to another page with the end point `/current/blacklist`
-- The black listed user will not be able to add/contact the user who black listed them.
