@@ -26,4 +26,6 @@ Lets Hang is a web application built to connect climbers together and help them 
 * Users can choose to delete their account, which deletes the about me along with it. 
 
 ## 4. Add Friend - Read, Create, Delete (Partial Crud)
-Not yet implemented.
+* When a user presses "Add Friend" button, a friend request is created.
+* Users can view their friends in their profile page.
+* Users can choose to delete a specific friend.
